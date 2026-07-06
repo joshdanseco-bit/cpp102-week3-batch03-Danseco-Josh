@@ -1,0 +1,6 @@
+flowchart TD
+    A[students] -->|examination| B(final)
+    B --> C{Let me think}
+    C -->|One| D[89,90,78]
+    C -->|Two| E[finalized]
+    C -->|Three| F[85]

@@ -1,0 +1,5 @@
+Algorithm
+Step 1: start
+Step 2: Auditorium seat count 20
+Step 3: Compute the total number seats of rows 30
+Step 4: Compute the displays results 12

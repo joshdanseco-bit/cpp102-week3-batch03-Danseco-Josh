@@ -1,0 +1,7 @@
+Start
+Input: the jeepney charges per kilometer traveled
+Process: per charges kilometer is 1 pesos 
+If:  make sure the chares is accurate 1 pesos
+Else:  make sure the fixed is accurate  mininum per distance
+Display: per kilometer traveled charges is 1 pesos
+End

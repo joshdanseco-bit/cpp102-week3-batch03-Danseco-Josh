@@ -1,0 +1,6 @@
+flowchart TD
+    A[grocery] -->|Get money| B(Go shopping)
+    B --> C{Let me think}
+    C -->|One| D[500]
+    C -->|Two| E[434]
+    C -->|Three| F[635]

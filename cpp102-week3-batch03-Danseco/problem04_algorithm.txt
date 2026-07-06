@@ -1,0 +1,7 @@
+Algorithm
+
+Start
+Step1: create the score of the students grade
+Step2: the student 3 grades is 86,90,78
+Step3: Compute the total average of the student
+Step4: finaled the total grade of students

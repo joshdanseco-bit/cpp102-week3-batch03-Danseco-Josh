@@ -1,0 +1,6 @@
+flowchart TD
+    A[Fenced] -->|Get money| B(Go shopping)
+    B --> C{Let me think}
+    C -->|One| D[Materials]
+    C -->|Two| E[calculation]
+    C -->|Three| F[Fa:fa-fenced]

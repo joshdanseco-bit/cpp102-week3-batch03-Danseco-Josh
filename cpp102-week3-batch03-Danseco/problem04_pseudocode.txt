@@ -1,0 +1,8 @@
+Start
+
+Input: the three scores of examination of student 
+Process: input the scores of the students 86,90,78
+If: input the total grade of the student
+Else:  if finalized it the total grade
+Display:make sure the finalized grade is 85 
+End

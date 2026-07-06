@@ -1,0 +1,6 @@
+flowchart TD
+    A[family travel] -->|Get money| B(travel)
+    B --> C{Let me think}
+    C -->|One| D[toll fee]
+    C -->|Two| E[fuel cost]
+    C -->|Three| F[travelled]

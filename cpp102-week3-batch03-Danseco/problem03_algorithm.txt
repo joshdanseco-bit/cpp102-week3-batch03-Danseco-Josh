@@ -1,0 +1,8 @@
+Algorithm
+
+Start
+Step1: calculate the jeepney charges
+Step2: per kilometer is 1 pesos
+Step3: the distance make it accurate per charges destination
+Step4: the charges fit accurate per kilometer 
+Step5: the displays result are fare

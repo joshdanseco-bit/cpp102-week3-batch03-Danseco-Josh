@@ -1,0 +1,7 @@
+Start
+Input: Auditorium'seats equal rows 20
+Process: Make sure the seats arranged equal per row 10
+If: input the seats  columns 15
+Else: arranged it equally per rows 
+Display: set the displays and  the results 
+End

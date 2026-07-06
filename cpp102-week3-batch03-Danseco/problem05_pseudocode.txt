@@ -1,0 +1,8 @@
+Start
+
+Input: per grocery has 3 cart different price and quantity
+Process: input the total of the grocery 3 carts 500, 434 , 635
+If: input the diffrent price same quantity
+Else: if compute all the totals
+Display: finalized the total computation of the grocery
+End

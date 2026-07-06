@@ -1,0 +1,7 @@
+Start
+Input: the fenced should all sides 
+Process: make it align the fenced inproper
+If: input make sure the fenced has perimeters 
+Else:  if the fenced has problem fix it per line
+Display:its sqaure lot all fenced  on all sides 
+End

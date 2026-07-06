@@ -1,0 +1,8 @@
+Start
+
+Input: total traveled of family toll fee and fuel cost 
+Process: input per toll fee had 34 and fuel cost per liter 74
+If: input if calculate the total spend the travel 705 the gas and toll fee 68
+Else: if compute the total spend of the family
+Display: thhe total spend will be 773 of the family
+End

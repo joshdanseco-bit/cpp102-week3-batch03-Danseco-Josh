@@ -1,0 +1,9 @@
+jeepney
+    title My school day
+    section Go to schools
+      Make coffee: 5: Me
+      Go upstairs: 3: Me
+      Do work: 1: Me, 
+    section Go home
+      Go downstairs: 6: Me
+      Sit down: 6: Me

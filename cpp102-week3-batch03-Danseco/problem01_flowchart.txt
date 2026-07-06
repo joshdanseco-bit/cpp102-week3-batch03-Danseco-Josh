@@ -1,0 +1,6 @@
+flowchart TD
+    A[Seating] -->|equal| B(auditorium)
+    B --> C{Let me think}
+    C -->|One| D[row3]
+    C -->|Two| E[row2]
+    C -->|Three| F[1]

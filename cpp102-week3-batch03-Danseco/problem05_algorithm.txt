@@ -1,0 +1,7 @@
+Algorithm
+
+start
+Step1:total the  grocery the different 3 cart
+Step2:each three cart has 500, 434 , 635
+Step3:each cart has same quantity but difference price
+Step4: compute the total cost of grocery three cart 1569

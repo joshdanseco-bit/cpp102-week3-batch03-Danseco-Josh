@@ -1,0 +1,7 @@
+Algorithm
+
+Start
+Step1:compute the total fare and a fuel cost
+Step2:per toll fee fare has 34 and fuel cost is 78
+Step3 per traveled will cost 705 the full tank and 68 for toll fee
+Step4 per traveled will end up cost 773 total per traveled
